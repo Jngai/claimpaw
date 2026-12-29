@@ -1,0 +1,41 @@
+[
+  {
+    "pet_id": "pet-maple",
+    "owner_id": "owner-alex-rivera",
+    "name": "Maple",
+    "species": "dog",
+    "breed": "Labrador mix",
+    "date_of_birth": "2021-04-12",
+    "sex": "female",
+    "microchip_id": "SYN-CHIP-1001",
+    "policy_ids": ["POL-MAPLE-GOLD"],
+    "notes": "Synthetic demo pet.",
+    "synthetic": true
+  },
+  {
+    "pet_id": "pet-pixel",
+    "owner_id": "owner-alex-rivera",
+    "name": "Pixel",
+    "species": "cat",
+    "breed": "Domestic shorthair",
+    "date_of_birth": "2023-08-02",
+    "sex": "male",
+    "microchip_id": "SYN-CHIP-1002",
+    "policy_ids": ["POL-PIXEL-BASIC"],
+    "notes": "Synthetic demo pet.",
+    "synthetic": true
+  },
+  {
+    "pet_id": "pet-nori",
+    "owner_id": "owner-jordan-lee",
+    "name": "Nori",
+    "species": "dog",
+    "breed": "Shiba Inu",
+    "date_of_birth": "2020-11-19",
+    "sex": "female",
+    "microchip_id": "SYN-CHIP-2001",
+    "policy_ids": ["POL-NORI-PLUS"],
+    "notes": "Synthetic pet belonging to a different owner.",
+    "synthetic": true
+  }
+]

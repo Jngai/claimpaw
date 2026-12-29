@@ -1,0 +1,26 @@
+[
+  {
+    "claim_id": "CLM-MAPLE-PRIOR-001",
+    "owner_id": "owner-alex-rivera",
+    "pet_id": "pet-maple",
+    "policy_id": "POL-MAPLE-GOLD",
+    "invoice_id": "INV-MAPLE-PRIOR-000",
+    "invoice_number": "NSVH-1000",
+    "date_of_service": "2026-02-10",
+    "claimed_amount": "200.00",
+    "status": "previously_submitted",
+    "notes": "Synthetic prior claim used to demonstrate remaining deductible and coverage."
+  },
+  {
+    "claim_id": "CLM-PIXEL-DUP-001",
+    "owner_id": "owner-alex-rivera",
+    "pet_id": "pet-pixel",
+    "policy_id": "POL-PIXEL-BASIC",
+    "invoice_id": "INV-PIXEL-DUP-003",
+    "invoice_number": "HHC-4403",
+    "date_of_service": "2026-06-18",
+    "claimed_amount": "180.00",
+    "status": "previously_submitted",
+    "notes": "Synthetic duplicate-claim scenario."
+  }
+]

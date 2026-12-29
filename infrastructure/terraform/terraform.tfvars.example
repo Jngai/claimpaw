@@ -1,0 +1,7 @@
+aws_profile            = "claimpaw-personal"
+aws_region             = "us-east-1"
+project_name           = "claimpaw"
+environment            = "dev"
+enable_knowledge_base  = false
+enable_agentcore       = false
+agent_container_uri    = ""

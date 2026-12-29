@@ -1,0 +1,237 @@
+[
+  {
+    "policy_id": "POL-MAPLE-GOLD",
+    "owner_id": "owner-alex-rivera",
+    "pet_id": "pet-maple",
+    "insurer_name": "Northstar Pet Mutual",
+    "plan_name": "Gold Complete",
+    "policy_number": "NPM-GLD-10021",
+    "effective_date": "2026-01-01",
+    "expiration_date": "2026-12-31",
+    "annual_deductible": "250.00",
+    "deductible_used": "50.00",
+    "reimbursement_percentage": "0.80",
+    "annual_coverage_limit": "10000.00",
+    "coverage_used": "200.00",
+    "calculation_order": "deductible_then_coinsurance",
+    "required_claim_documents": ["veterinary_invoice", "itemized_invoice", "medical_record"],
+    "exclusions": [
+      {
+        "exclusion_id": "EX-GOLD-GROOM",
+        "category": "cosmetic",
+        "description": "Cosmetic grooming, nail trims for appearance, and elective boarding are excluded.",
+        "keywords": ["grooming", "nail trim", "boarding"],
+        "citation": {
+          "document_id": "northstar-gold-complete",
+          "section": "Exclusions",
+          "page": 1,
+          "quote": "Cosmetic grooming, nail trims for appearance, and elective boarding are not covered.",
+          "source_path": "sample-data/policies/northstar-gold-complete.md"
+        }
+      }
+    ],
+    "waiting_periods": [
+      {
+        "waiting_period_id": "WP-GOLD-ILLNESS",
+        "category": "illness",
+        "days": 14,
+        "description": "Illness claims are subject to a 14-day waiting period after the effective date.",
+        "citation": {
+          "document_id": "northstar-gold-complete",
+          "section": "Waiting periods",
+          "page": 1,
+          "quote": "Illness coverage begins after a 14-day waiting period.",
+          "source_path": "sample-data/policies/northstar-gold-complete.md"
+        }
+      }
+    ],
+    "coverage_rules": [
+      {
+        "rule_id": "CR-GOLD-EXAM",
+        "category": "exam",
+        "covered": true,
+        "description": "Veterinary examination fees for covered visits are eligible expenses.",
+        "citation": {
+          "document_id": "northstar-gold-complete",
+          "section": "Covered expenses",
+          "page": 1,
+          "quote": "Examination fees for covered accident, illness, and wellness visits are eligible.",
+          "source_path": "sample-data/policies/northstar-gold-complete.md"
+        }
+      },
+      {
+        "rule_id": "CR-GOLD-WELLNESS",
+        "category": "wellness",
+        "covered": true,
+        "description": "Preventive wellness services listed on the invoice are eligible under Gold Complete.",
+        "citation": {
+          "document_id": "northstar-gold-complete",
+          "section": "Covered expenses",
+          "page": 1,
+          "quote": "Wellness vaccines and screening tests listed in the schedule are eligible.",
+          "source_path": "sample-data/policies/northstar-gold-complete.md"
+        }
+      },
+      {
+        "rule_id": "CR-GOLD-DENTAL",
+        "category": "dental",
+        "covered": true,
+        "description": "Dental procedures for documented dental disease are eligible after waiting periods.",
+        "citation": {
+          "document_id": "northstar-gold-complete",
+          "section": "Covered expenses",
+          "page": 1,
+          "quote": "Dental procedures for documented dental disease are covered.",
+          "source_path": "sample-data/policies/northstar-gold-complete.md"
+        }
+      },
+      {
+        "rule_id": "CR-GOLD-ILLNESS",
+        "category": "illness",
+        "covered": true,
+        "description": "Illness diagnostics and treatment are eligible after the waiting period.",
+        "citation": {
+          "document_id": "northstar-gold-complete",
+          "section": "Covered expenses",
+          "page": 1,
+          "quote": "Illness diagnostics and treatment are covered after the waiting period.",
+          "source_path": "sample-data/policies/northstar-gold-complete.md"
+        }
+      }
+    ],
+    "uncertainty_flags": [],
+    "source_document_id": "northstar-gold-complete",
+    "source_path": "sample-data/policies/northstar-gold-complete.md",
+    "synthetic": true
+  },
+  {
+    "policy_id": "POL-PIXEL-BASIC",
+    "owner_id": "owner-alex-rivera",
+    "pet_id": "pet-pixel",
+    "insurer_name": "Harbor Pet Assurance",
+    "plan_name": "Basic Accident Illness",
+    "policy_number": "HPA-BSC-2044",
+    "effective_date": "2026-03-01",
+    "expiration_date": "2027-02-28",
+    "annual_deductible": "500.00",
+    "deductible_used": "0.00",
+    "reimbursement_percentage": "0.70",
+    "annual_coverage_limit": "5000.00",
+    "coverage_used": "0.00",
+    "calculation_order": "deductible_then_coinsurance",
+    "required_claim_documents": ["veterinary_invoice", "itemized_invoice"],
+    "exclusions": [
+      {
+        "exclusion_id": "EX-BASIC-DENTAL",
+        "category": "dental",
+        "description": "Dental cleaning and periodontal procedures are excluded on the Basic plan.",
+        "keywords": ["dental", "periodontal", "teeth cleaning"],
+        "citation": {
+          "document_id": "harbor-basic-accident-illness",
+          "section": "Exclusions",
+          "page": 1,
+          "quote": "Dental cleaning and periodontal procedures are excluded.",
+          "source_path": "sample-data/policies/harbor-basic-accident-illness.md"
+        }
+      },
+      {
+        "exclusion_id": "EX-BASIC-WELLNESS",
+        "category": "wellness",
+        "description": "Routine wellness and preventive care are excluded on the Basic plan.",
+        "keywords": ["vaccine", "wellness", "preventive"],
+        "citation": {
+          "document_id": "harbor-basic-accident-illness",
+          "section": "Exclusions",
+          "page": 1,
+          "quote": "Routine wellness and preventive care are not covered.",
+          "source_path": "sample-data/policies/harbor-basic-accident-illness.md"
+        }
+      }
+    ],
+    "waiting_periods": [
+      {
+        "waiting_period_id": "WP-BASIC-ILLNESS",
+        "category": "illness",
+        "days": 14,
+        "description": "Illness claims are subject to a 14-day waiting period after the effective date.",
+        "citation": {
+          "document_id": "harbor-basic-accident-illness",
+          "section": "Waiting periods",
+          "page": 1,
+          "quote": "Illness coverage begins 14 days after the policy effective date.",
+          "source_path": "sample-data/policies/harbor-basic-accident-illness.md"
+        }
+      }
+    ],
+    "coverage_rules": [
+      {
+        "rule_id": "CR-BASIC-EXAM",
+        "category": "exam",
+        "covered": true,
+        "description": "Examination fees for covered accident or illness visits are eligible.",
+        "citation": {
+          "document_id": "harbor-basic-accident-illness",
+          "section": "Covered expenses",
+          "page": 1,
+          "quote": "Examination fees for covered accident or illness visits are eligible.",
+          "source_path": "sample-data/policies/harbor-basic-accident-illness.md"
+        }
+      },
+      {
+        "rule_id": "CR-BASIC-ILLNESS",
+        "category": "illness",
+        "covered": true,
+        "description": "Illness diagnostics and treatment are eligible after the waiting period.",
+        "citation": {
+          "document_id": "harbor-basic-accident-illness",
+          "section": "Covered expenses",
+          "page": 1,
+          "quote": "Illness diagnostics and treatment are covered after the waiting period.",
+          "source_path": "sample-data/policies/harbor-basic-accident-illness.md"
+        }
+      }
+    ],
+    "uncertainty_flags": [],
+    "source_document_id": "harbor-basic-accident-illness",
+    "source_path": "sample-data/policies/harbor-basic-accident-illness.md",
+    "synthetic": true
+  },
+  {
+    "policy_id": "POL-NORI-PLUS",
+    "owner_id": "owner-jordan-lee",
+    "pet_id": "pet-nori",
+    "insurer_name": "Northstar Pet Mutual",
+    "plan_name": "Gold Complete",
+    "policy_number": "NPM-GLD-20088",
+    "effective_date": "2026-01-01",
+    "expiration_date": "2026-12-31",
+    "annual_deductible": "250.00",
+    "deductible_used": "0.00",
+    "reimbursement_percentage": "0.80",
+    "annual_coverage_limit": "10000.00",
+    "coverage_used": "0.00",
+    "calculation_order": "deductible_then_coinsurance",
+    "required_claim_documents": ["veterinary_invoice", "itemized_invoice"],
+    "exclusions": [],
+    "waiting_periods": [],
+    "coverage_rules": [
+      {
+        "rule_id": "CR-NORI-EXAM",
+        "category": "exam",
+        "covered": true,
+        "description": "Examination fees are eligible.",
+        "citation": {
+          "document_id": "northstar-gold-complete",
+          "section": "Covered expenses",
+          "page": 1,
+          "quote": "Examination fees for covered accident, illness, and wellness visits are eligible.",
+          "source_path": "sample-data/policies/northstar-gold-complete.md"
+        }
+      }
+    ],
+    "uncertainty_flags": [],
+    "source_document_id": "northstar-gold-complete",
+    "source_path": "sample-data/policies/northstar-gold-complete.md",
+    "synthetic": true
+  }
+]

@@ -1,0 +1,23 @@
+services:
+  api:
+    image: python:3.13-slim
+    working_dir: /app
+    volumes:
+      - .:/app
+    command: >
+      bash -lc "pip install -e './backend[dev]' &&
+      uvicorn claimpaw.api.app:app --host 0.0.0.0 --port 8001"
+    ports:
+      - "8001:8001"
+  dashboard:
+    image: node:24-alpine
+    working_dir: /app/frontend
+    volumes:
+      - .:/app
+    environment:
+      CLAIMPAW_API_PROXY: http://api:8001
+    command: sh -lc "npm install && npm run dev -- --host 0.0.0.0"
+    ports:
+      - "5173:5173"
+    depends_on:
+      - api

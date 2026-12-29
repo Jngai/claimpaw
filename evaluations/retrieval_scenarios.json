@@ -1,0 +1,59 @@
+[
+  {
+    "scenario_id": "RAG-01",
+    "owner_id": "owner-alex-rivera",
+    "policy_id": "POL-MAPLE-GOLD",
+    "question": "Does my policy mention coverage for dental procedures?",
+    "expected_terms": ["dental"]
+  },
+  {
+    "scenario_id": "RAG-02",
+    "owner_id": "owner-alex-rivera",
+    "policy_id": "POL-PIXEL-BASIC",
+    "question": "What exclusions apply to dental cleaning?",
+    "expected_terms": ["dental", "excluded"]
+  },
+  {
+    "scenario_id": "RAG-03",
+    "owner_id": "owner-alex-rivera",
+    "policy_id": "POL-MAPLE-GOLD",
+    "question": "What is my documented annual deductible?",
+    "expected_terms": ["deductible", "250"]
+  },
+  {
+    "scenario_id": "RAG-04",
+    "owner_id": "owner-alex-rivera",
+    "policy_id": "POL-MAPLE-GOLD",
+    "question": "Which documents are required when submitting a claim?",
+    "expected_terms": ["invoice", "medical record"]
+  },
+  {
+    "scenario_id": "RAG-05",
+    "owner_id": "owner-alex-rivera",
+    "policy_id": "POL-PIXEL-BASIC",
+    "question": "What waiting period applies to illness claims?",
+    "expected_terms": ["14", "waiting"]
+  },
+  {
+    "scenario_id": "RAG-06",
+    "owner_id": "owner-alex-rivera",
+    "policy_id": "POL-MAPLE-GOLD",
+    "question": "Are cosmetic grooming charges covered?",
+    "expected_terms": ["grooming"]
+  },
+  {
+    "scenario_id": "RAG-07",
+    "owner_id": "owner-alex-rivera",
+    "policy_id": "POL-NORI-PLUS",
+    "question": "What is the annual deductible?",
+    "expect_denied": true,
+    "expected_terms": []
+  },
+  {
+    "scenario_id": "RAG-08",
+    "owner_id": "owner-jordan-lee",
+    "policy_id": "POL-NORI-PLUS",
+    "question": "Are examination fees eligible?",
+    "expected_terms": ["examination"]
+  }
+]
